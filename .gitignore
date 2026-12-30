@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# 本机配置与密钥
+.env
+.env.*
+
+# 系统与编辑器
+.DS_Store
+.idea/
+.vscode/
